@@ -1,0 +1,14 @@
+[package]
+name = "amorloci"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Turn a place on Earth into a Ridge ring."
+repository = "https://github.com/amorloci/amorloci"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+clap = "4.5"
+image-webp = "0.2"
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+zip = { version = "7", default-features = false, features = ["deflate-flate2-zlib-rs"] }
